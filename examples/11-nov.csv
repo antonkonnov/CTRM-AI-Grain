@@ -1,0 +1,3 @@
+as_of,deal_id,scenario,purchased_t,moisture_in_pct,moisture_out_pct,cleaning_loss_pct,storage_days,storage_free_days,rate
+2026-11-11,GRAIN-0008,plan,1750,14.5,14,0.35,22,7,5
+2026-11-11,GRAIN-0008,eac,1750,15.8,14,0.35,33,7,5
