@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.key
+*.pem
+*.csv
+*.json
+*.xlsx
+!examples/11-nov.csv
+!examples/12-nov.csv
+!examples/deals.csv
